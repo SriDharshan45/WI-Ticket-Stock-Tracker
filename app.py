@@ -72,6 +72,7 @@ TERMINAL_LOCATIONS = [
     "GT1250",
     "WI GT20",
     "WV GT20"
+    "Sri Place RPS2"
 ]
 
 
